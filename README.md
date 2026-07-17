@@ -1,0 +1,2 @@
+# Embilipitiya-Royal-College-Attendance-Exam-Marks-System-1
+A comprehensive web-based Student Attendance &amp; Examination Marks Management System developed for Embilipitiya Royal College. This system enables administrators and teachers to efficiently manage students, classes, attendance, examination results, parent notifications, and academic reports through a secure and user-friendly interface. 
